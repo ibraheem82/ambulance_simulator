@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@keyframes dash {
+    to {
+        stroke-dashoffset: -20;
+    }
+}
+
+.animate-dash {
+    animation: dash 1s linear infinite;
+}
+
+.custom-marker {
+    cursor: pointer !important;
+    transition: all 0.5s ease-in-out;
+}
+
+/* Leaflet Overrides for Cursor */
+.leaflet-interactive {
+    cursor: pointer;
+}
